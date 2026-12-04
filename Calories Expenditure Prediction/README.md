@@ -37,7 +37,7 @@ Linear models are about **9 times worse** than the tree models. Calories burned 
 
 ## 🚀 Run it
 
-1. Download `train.csv` from the [competition page](https://www.kaggle.com/competitions/playground-series-s5e5/data). It's too big to keep in this repo; `test.csv` and `sample_submission.csv` are already here.
+1. Download `train.csv` from the [competition page](https://www.kaggle.com/competitions/playground-series-s5e5/data). It isn't included in this repo, but `test.csv` and `sample_submission.csv` are already here.
 2. Put it next to `Calories_Expenditure_Prediction.ipynb` and run the notebook.
 
 ```bash

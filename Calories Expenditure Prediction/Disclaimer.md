@@ -3,4 +3,4 @@ The dataset used in this project is from the **Playground Series - Season 5, Epi
 🗓️ **Competition Duration:**May 1, 2025 – June 1, 2025   
 🔗 **All rights to the dataset belong to Playground Series Kaggle.**  
 
-This project is purely for learning and experimentation—it is for learning and practice only.  
+This project is purely for learning and practice.  

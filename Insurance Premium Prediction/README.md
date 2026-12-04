@@ -34,7 +34,7 @@ The data is messy on purpose: `Previous Claims` is 30% missing, `Occupation` 30%
 
 ## 🚀 Run it
 
-1. Download `train.csv`, `test.csv` and `sample_submission.csv` from the [competition page](https://www.kaggle.com/competitions/playground-series-s4e12/data). They're too big to keep in this repo.
+1. Download `train.csv`, `test.csv` and `sample_submission.csv` from the [competition page](https://www.kaggle.com/competitions/playground-series-s4e12/data). They aren't included in this repo.
 2. Put them next to `Insurance Premium.ipynb` and run the notebook.
 
 ```bash
