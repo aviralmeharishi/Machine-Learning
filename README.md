@@ -163,7 +163,7 @@ Every supervised project reports its score on data the model **never saw during 
 ```bash
 git clone https://github.com/aviralmeharishi/machine-learning.git
 cd machine-learning
-pip install pandas numpy matplotlib seaborn scipy scikit-learn xgboost lightgbm catboost
+pip install -r requirements.txt
 ```
 
 Each folder's README lists what that project needs. The Kaggle projects say which file to download from the competition page.
