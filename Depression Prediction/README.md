@@ -12,7 +12,7 @@
 
 2,556 survey responses from students and working professionals (`final_depression_dataset_1.csv`), covering age, gender, degree, CGPA, work or academic pressure, job or study satisfaction, sleep, diet, financial stress, family history and work/study hours. **17.8%** of the respondents report depression. The column meanings are in [Data Description.md](Data%20Description.md).
 
-For the exploratory side of this dataset, see the [EDA version](https://github.com/aviralmeharishi/eda/tree/main/Depression).
+For the exploratory side of this dataset, see the [EDA version](https://github.com/aviralmeharishi/Data-Explorations/tree/main/Depression).
 
 ## 🛠️ What I did
 

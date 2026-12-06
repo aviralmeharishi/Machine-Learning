@@ -172,6 +172,6 @@ Each folder's README lists what that project needs. The Kaggle projects say whic
 
 <div align="center">
 
-Made by <a href="https://github.com/aviralmeharishi">Aviral Meharishi</a> · More: <a href="https://github.com/aviralmeharishi/eda">EDA projects</a> · <a href="https://github.com/aviralmeharishi/sql">SQL case studies</a>
+Made by <a href="https://github.com/aviralmeharishi">Aviral Meharishi</a> · More: <a href="https://github.com/aviralmeharishi/Data-Explorations">EDA projects</a> · <a href="https://github.com/aviralmeharishi/sql">SQL case studies</a>
 
 </div>
