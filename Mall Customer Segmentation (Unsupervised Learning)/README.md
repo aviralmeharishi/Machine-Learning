@@ -10,7 +10,7 @@
 
 ## 🧾 The data
 
-2,141 customers (`Mall_Customers.csv`) with gender, age, annual income (k$) and a spending score from 1 to 100. There are no missing values, no duplicates and no extreme outliers.
+2,141 customers (`Mall_Customers.csv`) with gender, age, annual income (k$) and a spending score from 1 to 100. There are no missing values, no duplicates and no extreme outliers. Column details are in [Data Description.md](Data%20Description.md).
 
 ## 🛠️ What I did
 
