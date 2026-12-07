@@ -10,7 +10,7 @@
 
 ## 🧾 The data
 
-230,130 daily sales rows from 2010–2016 (the test period is 2017 onwards):
+230,130 daily sales rows from 2010–2016 (the test period is 2017 onwards). Column details and the blank `num_sold` rows are explained in [Data Description.md](Data%20Description.md):
 
 | Column | What it is |
 |---|---|
