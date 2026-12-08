@@ -22,6 +22,6 @@
 ## Things to know before using it
 
 - `Experience` has 52 negative values (minimum -3). They are data-entry errors. Decide whether to take the absolute value or treat them as missing, and say which in the notebook.
-- `ZIP Code` is a label, not a quantity. Do not feed it to a model as a plain number. 1 ZIP codes have only four digits, so check them before grouping by region.
+- `ZIP Code` is a label, not a quantity. Do not feed it to a model as a plain number. One ZIP code has only four digits (9307), so check it before grouping by region.
 - The target is imbalanced (about 1 in 10 customers took the loan), so accuracy alone looks good even for a model that never predicts a loan. Look at precision, recall and F1 too.
 - `ID` carries no information about the customer and should be dropped before modelling.
