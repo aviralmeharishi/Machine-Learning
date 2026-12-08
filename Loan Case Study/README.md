@@ -14,7 +14,7 @@ Thera Bank has many depositors but few borrowers. In last year's campaign, only 
 
 ## 🧾 The data
 
-5,000 customers × 14 columns (`Data.xlsx`): age, experience, income, family size, credit card spend, education, mortgage, and whether the customer has a securities account, a CD account, online banking or a bank credit card. The target is `Personal Loan` (yes/no).
+5,000 customers × 14 columns (`Data.xlsx`, column details in [Data Description.md](Data%20Description.md)): age, experience, income, family size, credit card spend, education, mortgage, and whether the customer has a securities account, a CD account, online banking or a bank credit card. The target is `Personal Loan` (yes/no).
 
 ## 🛠️ What I did
 
