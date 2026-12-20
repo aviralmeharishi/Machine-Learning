@@ -1,5 +1,5 @@
 
-# Data Description — `train.csv` (`playground-series-s6e10`)
+# **Data Description**
 
 ## Overview
 - **Rows:** 699,635
