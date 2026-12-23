@@ -1,4 +1,4 @@
-# **Data Description — Fraud Detection (`playground-series-s6e11`)
+# **Data Description** 
 
 ## 1. Dataset Overview
 
