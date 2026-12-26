@@ -1,8 +1,8 @@
 
 ## **🚨 Disclaimer**
-- The dataset used in this project is from the **Playground Series - Season 6, Episode 10** on Kaggle.  
+- The dataset used in this project is from the **Playground Series - Season 5, Episode 11** on Kaggle.  
 ---
-- 🗓️ **Competition Duration:** is Oct 1, 2026 – Nov 1, 2026  
+- 🗓️ **Competition Duration:** is Nov 1, 2025 – Dec 1, 2025  
 ---
 - 🔗 **All rights to the dataset belong to Playground Series Kaggle.**  
 ---
